@@ -8,10 +8,10 @@ Le fil rouge du cours est un assistant qui répond en français à des questions
 
 ## Les TP
 
-| TP | Sujet | Durée | Google Colab |
-|---|---|---|---|
-| 1 | [Du texte aux tokens](notebooks/01_tokenisation.ipynb) | 30 min | [![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MBIANDI/ISE3-NLP-26/blob/main/notebooks/01_tokenisation.ipynb) |
-| 1 bis | [word2vec et RNN](notebooks/01bis_word2vec_rnn.ipynb) (à la maison) | 1 h 45 | [![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MBIANDI/ISE3-NLP-26/blob/main/notebooks/01bis_word2vec_rnn.ipynb) |
+| TP | Sujet | Où | Durée | Google Colab |
+|---|---|---|---|---|
+| 1 | [Du texte aux tokens](notebooks/01_tokenisation.ipynb) | À la maison | 30 min | [![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MBIANDI/ISE3-NLP-26/blob/main/notebooks/01_tokenisation.ipynb) |
+| 1 bis | [word2vec et RNN](notebooks/01bis_word2vec_rnn.ipynb) | En séance | 1 h 45 | [![Ouvrir dans Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MBIANDI/ISE3-NLP-26/blob/main/notebooks/01bis_word2vec_rnn.ipynb) |
 
 ## Trois façons de récupérer un TP
 
