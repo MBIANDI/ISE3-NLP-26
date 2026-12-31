@@ -1,0 +1,22 @@
+[project]
+name = "ise3-nlp-26"
+version = "0.1.0"
+description = "TP de NLP, ISSEA ISE3 : modèles de langue et agents d'analyse de données"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "pandas>=2.2",
+    "tiktoken==0.12.0",
+]
+
+[dependency-groups]
+dev = [
+    "jupyterlab",
+    "ruff",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.format]
+quote-style = "double"
