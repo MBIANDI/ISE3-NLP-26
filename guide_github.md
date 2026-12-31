@@ -11,23 +11,88 @@
 
 ## Travailler en groupe avec Git
 
-### A. Une seule fois, au début
+**Git** est le programme installé sur votre ordinateur ; **GitHub** est le site. Les étapes 1 à 4 se font une seule fois.
 
-1. Créez un compte sur github.com.
-2. Installez [Git](https://git-scm.com) et [uv](https://docs.astral.sh/uv/).
-3. Un seul membre du groupe : sur le dépôt du cours, cliquez sur **Use this template** > *Create a new repository*, choisissez **Private**. Puis, dans *Settings > Collaborators*, ajoutez les autres membres et l'enseignante (`MBIANDI`).
-4. Chaque membre ouvre un terminal et tape, en remplaçant ce qui est entre `<...>` :
+Les commandes se tapent dans un **terminal**. Sous Windows : menu Démarrer, tapez `PowerShell`, puis Entrée. Sous macOS : ouvrez l'application *Terminal*.
+
+### 1. Créer un compte GitHub
+
+Sur https://github.com, cliquez sur **Sign up**, puis confirmez votre adresse e-mail.
+
+### 2. Installer Git, GitHub CLI et uv
+
+**Windows** (dans PowerShell) :
+
+```powershell
+winget install --id Git.Git -e --source winget
+winget install --id GitHub.cli -e --source winget
+winget install --id astral-sh.uv -e --source winget
+```
+
+Si `winget` n'est pas reconnu, téléchargez les installateurs sur https://git-scm.com/downloads et https://cli.github.com (gardez les choix proposés), et suivez https://docs.astral.sh/uv/ pour uv.
+
+**macOS :** tapez `xcode-select --install` pour installer Git. **Linux (Ubuntu) :** `sudo apt install git`. Pour GitHub CLI et uv, suivez https://cli.github.com et https://docs.astral.sh/uv/.
+
+**Vérifiez :** fermez le terminal, ouvrez-en un nouveau, puis tapez :
+
+```bash
+git --version
+gh --version
+uv --version
+```
+
+Chaque commande doit afficher un numéro de version.
+
+### 3. Se présenter à Git
+
+Git inscrit votre nom sur chaque étape enregistrée. Remplacez ce qui est entre `<...>` (sans garder les chevrons) :
 
 ```bash
 git config --global user.name "<Votre nom>"
-git config --global user.email "<votre adresse e-mail>"
+git config --global user.email "<adresse de votre compte GitHub>"
+```
+
+Cela ne vous connecte pas à GitHub : c'est l'objet de l'étape suivante.
+
+### 4. Relier son compte GitHub à son ordinateur (authentification)
+
+L'authentification prouve à GitHub que c'est bien vous. **Le mot de passe du compte ne fonctionne pas** pour Git : on se connecte par le navigateur, avec la commande `gh` (*GitHub CLI*). Tapez :
+
+```bash
+gh auth login
+```
+
+Répondez aux questions (utilisez les flèches, puis Entrée) :
+
+1. Compte : **GitHub.com**.
+2. Protocole : **HTTPS**.
+3. Utiliser ce compte pour Git : **Yes**.
+4. Méthode : **Login with a web browser**.
+
+Un code s'affiche. Appuyez sur Entrée, collez le code dans la page qui s'ouvre, puis autorisez l'accès. Vérifiez : la commande suivante doit afficher votre nom de compte.
+
+```bash
+gh auth status
+```
+
+> **Ordinateur partagé** (salle informatique) : avant de partir, tapez `gh auth logout`.
+
+Ne donnez à personne votre mot de passe ni vos codes de connexion, et ne les écrivez jamais dans un notebook.
+
+### A. Créer le dépôt du groupe et le copier
+
+1. **Un seul membre du groupe :** sur le dépôt du cours, cliquez sur **Use this template** > *Create a new repository*, choisissez **Private**. Puis, dans *Settings > Collaborators*, ajoutez les autres membres et l'enseignante (`MBIANDI`).
+2. **Les autres membres :** acceptez l'invitation reçue par e-mail (ou sur https://github.com/notifications).
+3. **Chaque membre**, dans un terminal :
+
+```bash
 git clone https://github.com/<compte>/<depot-du-groupe>
 cd <depot-du-groupe>
 git remote add cours https://github.com/MBIANDI/ISE3-NLP-26
 uv sync
 ```
 
-`git clone` copie le dépôt du groupe sur votre ordinateur (GitHub peut vous demander de vous connecter). `cours` est le surnom donné au dépôt du cours.
+`git clone` copie le dépôt du groupe sur votre ordinateur. `cours` est le surnom donné au dépôt du cours. Une erreur *Repository not found* signifie en général que l'invitation n'est pas acceptée, ou que vous êtes connecté avec un autre compte.
 
 ### B. Récupérer un nouveau TP
 
