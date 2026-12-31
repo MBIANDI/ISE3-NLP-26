@@ -30,12 +30,47 @@ est perdu.
 
 ## Travailler sur son ordinateur
 
-Avec [uv](https://docs.astral.sh/uv/), depuis le dossier du dépôt :
+### 1. Installer uv (une seule fois)
+
+[uv](https://docs.astral.sh/uv/) installe Python et les bibliothèques du cours. Inutile
+d'installer Python séparément. Ouvrez un terminal (sous Windows : menu Démarrer, `PowerShell`).
+
+**Windows :**
+
+```powershell
+winget install --id astral-sh.uv -e --source winget
+```
+
+Si `winget` n'est pas reconnu :
+
+```powershell
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+**macOS et Linux :**
+
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+Fermez le terminal, ouvrez-en un nouveau, puis vérifiez que cette commande affiche un numéro de
+version :
+
+```bash
+uv --version
+```
+
+### 2. Lancer les notebooks
+
+Depuis le dossier du dépôt :
 
 ```bash
 uv sync
 uv run jupyter lab
 ```
+
+La première fois, `uv sync` télécharge les bibliothèques (dont PyTorch) : comptez quelques
+minutes selon la connexion.
 
 Une connexion est nécessaire à la première exécution du TP 1 (téléchargement du tokeniseur).
 
