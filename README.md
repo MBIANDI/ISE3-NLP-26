@@ -6,6 +6,9 @@ Statisticien Économiste. Enseignante : Marie Thérèse MBIA NDI.
 Le fil rouge du cours est un assistant qui répond en français à des questions sur des tableaux
 économiques, en SQL ou en pandas.
 
+**Débutant avec GitHub ?** Lisez d'abord la [fiche d'utilisation de GitHub](guide_github.md) :
+elle explique pas à pas comment récupérer les TP au fur et à mesure et rendre votre travail.
+
 ## Les TP
 
 | TP | Sujet | Où | Durée | Google Colab |
@@ -24,9 +27,6 @@ est perdu.
 **3. Dépôt de groupe (recommandé pour le projet).** Cliquez sur **Use this template** (et non
 *Fork*), créez un dépôt **privé**, ajoutez l'enseignante (compte `MBIANDI`) dans
 *Settings > Collaborators*, puis clonez votre dépôt.
-
-Débutant avec GitHub ? Le guide pas à pas, et la façon de récupérer les nouveaux TP, sont
-à la fin de chaque notebook.
 
 ## Travailler sur son ordinateur
 
