@@ -25,6 +25,9 @@ est perdu.
 *Fork*), créez un dépôt **privé**, ajoutez l'enseignante (compte `MBIANDI`) dans
 *Settings > Collaborators*, puis clonez votre dépôt.
 
+Débutant avec GitHub ? Le guide pas à pas, et la façon de récupérer les nouveaux TP, sont
+à la fin de chaque notebook.
+
 ## Travailler sur son ordinateur
 
 Avec [uv](https://docs.astral.sh/uv/), depuis le dossier du dépôt :
